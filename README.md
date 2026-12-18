@@ -1,6 +1,6 @@
 # EcoExplorer
 
-EcoExplorer combines Google Earth Engine scripts for getting site information on climate, soils and vegetation with a Streamlit uploader for Earth Engine assets.
+EcoExplorer combines Google Earth Engine scripts for pulling site information on climate, soils and vegetation with a Streamlit uploader for Earth Engine assets.
 
 - [NLCD script](gee/EcoExplorer_NLCD.js) explores National Land Cover Database data. Set the input asset locations for your project before running.
 - [RAP script](gee/EcoExplorer_RAP.js) explores Rangeland Analysis Platform data. Review its configured datasets and project assets.
